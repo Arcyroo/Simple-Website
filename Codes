@@ -1,2 +1,16 @@
-<!DOCTYPE html!>
+<!DOCTYPE html>
 <html>
+<head>
+    <title>Arcyroo - Business Profile</title>
+</title>
+<body>
+    <h1>Halo My name is Arcyroo</h2>
+    <p>this is my first content</p>
+    <ul>
+        <li>create a simple business profile website</li>
+        <li>create a simple Python program</li>
+    </ul>
+    <p>Interested in trying?</p>
+    <button>Contact me</button>
+</body>
+</html>
